@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uz" data-plan="free" data-track="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inclusive Learning Book — To'siqsiz ta'lim</title>
+<meta name="description" content="ILB — nogironligi bor va imkoniyati cheklangan insonlar uchun ingliz tili, rus tili va IT bo'yicha onlayn ta'lim platformasi.">
+<meta name="theme-color" content="#2457e6">
+<meta property="og:title" content="Inclusive Learning Book — To'siqsiz ta'lim">
+<meta property="og:description" content="Nogironligi bor insonlar uchun ingliz tili, rus tili va IT onlayn ta'lim platformasi.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232457e6'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EILB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#view">Asosiy mazmunga o'tish</a>
+<div id="sp" aria-hidden="true"></div>
+<div id="spot" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="syms" aria-hidden="true"></div>
+<div class="bg-orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- KIRISH TEKSHIRUVI (gate) -->
+<div id="gate" class="gate" hidden></div>
+
+<!-- ASOSIY ILOVA -->
+<div id="app" hidden>
+  <header class="top" id="top">
+    <a href="#/home" class="brand" aria-label="ILB bosh sahifa">
+      <span class="logo" aria-hidden="true">ILB</span>
+      <span class="brand-t"><b>Inclusive Learning Book</b><small>To'siqsiz ta'lim</small></span>
+    </a>
+    <nav id="nav" class="nav" aria-label="Asosiy menyu"></nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="btnSearch" aria-label="Qidiruv (Ctrl+K)" title="Qidiruv (Ctrl+K)">🔍</button>
+      <button class="icon-btn" id="btnA11y" aria-label="Qulaylik sozlamalari" title="Qulaylik sozlamalari">♿</button>
+      <button class="icon-btn" id="btnMic" aria-label="Ovozli buyruq" title="Ovozli buyruq">🎙️</button>
+      <button class="chipx" id="btnXp" aria-label="Yutuqlar"></button>
+      <button class="me" id="btnMe" aria-label="Profil"></button>
+      <button class="icon-btn burger" id="btnBurger" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <footer id="footer"></footer>
+</div>
+
+<button class="totop" id="totop" aria-label="Yuqoriga" hidden>↑</button>
+<button class="botfab" id="botfab" aria-label="ILB yordamchi" title="ILB yordamchi">🤖</button>
+<div id="modal" class="modal" hidden></div>
+<div id="panel" class="panel" hidden></div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
